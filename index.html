@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diego Medina · Desarrollador Backend</title>
-<meta name="description" content="Portafolio de Diego Medina, desarrollador backend e ingeniero de sistemas (UIS). APIs REST con FastAPI, Nest.js y Spring Boot.">
+<meta name="description" content="Portafolio de Diego Medina, desarrollador backend (Ing. de Sistemas, UIS). APIs REST con FastAPI, Nest.js y Spring Boot, colas con AWS SQS y pruebas contra PostgreSQL real.">
 <meta property="og:title" content="Diego Medina · Desarrollador Backend">
-<meta property="og:description" content="APIs REST, bases de datos y buenas prácticas. Ingeniería de Sistemas, UIS.">
+<meta property="og:description" content="APIs REST que llegan a producción: FastAPI, Nest.js, Spring Boot, AWS SQS. Bucaramanga, Colombia.">
 <meta name="theme-color" content="#0a0e14">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0e14'/><text x='32' y='43' font-family='monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%233ddc97'>DM</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -183,7 +183,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
     <div>
       <span class="badge"><span class="dot"></span> Abierto a nuevas oportunidades</span>
       <h1>Hola, soy <span class="grad">Diego Medina</span>.</h1>
-      <p class="sub">Desarrollador backend e ingeniero de sistemas. Diseño y mantengo <strong>APIs REST</strong> con bases de datos bien modeladas, código limpio y foco en seguridad.</p>
+      <p class="sub">Desarrollador backend. He mantenido <strong>APIs en producción</strong> con FastAPI y Nest.js, procesado transacciones con <strong>colas de AWS SQS</strong>, y en mis proyectos pruebo contra un PostgreSQL real, no contra un mock.</p>
       <div class="role"><span id="typed"></span><span class="caret"></span></div>
       <div class="cta">
         <a class="btn primary" href="#proyectos">Ver proyectos →</a>
@@ -201,19 +201,19 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
   <section id="sobre-mi">
     <div class="reveal">
       <div class="eyebrow">// sobre mí</div>
-      <h2>Código que se entiende y se mantiene.</h2>
+      <h2>Me interesa el porqué de las cosas.</h2>
     </div>
     <div class="about">
       <div class="reveal">
-        <p>Soy estudiante de <strong>décimo semestre de Ingeniería de Sistemas</strong> en la Universidad Industrial de Santander (Bucaramanga), próximo a graduarme.</p>
-        <p>He trabajado desarrollando y manteniendo <strong>APIs REST con FastAPI, Nest.js y Spring Boot</strong>, sobre MySQL, PostgreSQL y MongoDB, con control de versiones en Git y Azure DevOps. También he construido herramientas internas de escritorio y una plataforma de liquidación y recaudo.</p>
-        <p>Complemento mi formación con <strong>ciberseguridad</strong> (MinTIC, Google) y practico a diario con proyectos propios que puedes revisar abajo.</p>
+        <p>Terminé las materias de <strong>Ingeniería de Sistemas en la Universidad Industrial de Santander</strong> (Bucaramanga) y solo me falta el grado.</p>
+        <p>En mi último trabajo mantuve <strong>APIs REST con FastAPI</strong>, moví el procesamiento de transacciones a <strong>colas de AWS SQS</strong>, optimicé una plataforma de liquidación y recaudo en <strong>Nest.js</strong> y rastreé una falla de producción hasta la configuración del <strong>pipeline de CI/CD</strong>.</p>
+        <p>Fuera del trabajo tengo un servidor propio con <strong>Arch Linux</strong> donde despliego con Docker, y construyo <strong>inventory-backend</strong> en Java 25 y Spring Boot 4: tiene una prueba que lanza 8 hilos a crear la misma categoría y exige un 201 y siete 409. Prefiero comprobar que algo funciona a suponerlo.</p>
       </div>
       <div class="stats reveal">
-        <div class="stat"><b data-count="10" data-suffix="º">0</b><span>semestre de Ing. de Sistemas</span></div>
-        <div class="stat"><b data-count="1" data-suffix="+">0</b><span>año como desarrollador</span></div>
-        <div class="stat"><b data-count="4">0</b><span>certificaciones</span></div>
-        <div class="stat"><b data-count="6">0</b><span>repos públicos</span></div>
+        <div class="stat"><b data-count="59">59</b><span>pruebas en inventory-backend</span></div>
+        <div class="stat"><b data-count="1" data-suffix="+">1+</b><span>año como desarrollador</span></div>
+        <div class="stat"><b data-count="5">5</b><span>certificaciones</span></div>
+        <div class="stat"><b data-count="343" data-suffix=" h">343 h</b><span>de formación en Java y Spring Boot</span></div>
       </div>
     </div>
   </section>
@@ -222,13 +222,13 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
     <div class="reveal">
       <div class="eyebrow">// stack</div>
       <h2>Herramientas con las que trabajo.</h2>
-      <p class="lead">Lo que uso en producción y lo que sigo aprendiendo.</p>
+      <p class="lead">Lo que he usado en producción y en mis proyectos. Lo marcado como básico lo estoy aprendiendo.</p>
     </div>
     <div class="stack reveal">
       <div class="group"><h3>lenguajes</h3><div class="chips"><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip soft">C# (básico)</span></div></div>
-      <div class="group"><h3>frameworks</h3><div class="chips"><span class="chip">FastAPI</span><span class="chip">Nest.js</span><span class="chip">Spring Boot</span><span class="chip">Tkinter</span><span class="chip soft">.NET (básico)</span></div></div>
-      <div class="group"><h3>bases de datos</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span></div></div>
-      <div class="group"><h3>devops &amp; herramientas</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Git / GitHub</span><span class="chip">Azure DevOps</span><span class="chip">Postman</span><span class="chip">Swagger / OpenAPI</span><span class="chip">Linux</span></div></div>
+      <div class="group"><h3>frameworks</h3><div class="chips"><span class="chip">FastAPI</span><span class="chip">Nest.js</span><span class="chip">Spring Boot</span><span class="chip">Spring Data JPA</span><span class="chip">Tkinter</span><span class="chip soft">.NET (básico)</span></div></div>
+      <div class="group"><h3>bases de datos</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Flyway</span></div></div>
+      <div class="group"><h3>devops &amp; herramientas</h3><div class="chips"><span class="chip">Docker</span><span class="chip">AWS SQS</span><span class="chip">GitHub Actions</span><span class="chip">Testcontainers</span><span class="chip">Git / GitHub</span><span class="chip">Azure DevOps</span><span class="chip">Postman</span><span class="chip">Swagger / OpenAPI</span><span class="chip">Linux</span></div></div>
     </div>
   </section>
 
@@ -244,10 +244,10 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
           <div class="when">Sep 2025 – Jul 2026</div>
         </div>
         <ul>
-          <li>Desarrollo y mantenimiento de APIs REST con FastAPI (Python) para sistemas internos de la compañía.</li>
-          <li>Herramientas de escritorio con Tkinter para apoyar procesos internos y soporte técnico.</li>
-          <li>Optimización de una plataforma interna de liquidación y recaudo con Nest.js (TypeScript).</li>
-          <li>Corrección de incidencias y soporte sobre MySQL y MongoDB, con Git y Azure DevOps.</li>
+          <li>Desarrollé y mantuve APIs REST con FastAPI (Python) e implementé el procesamiento asíncrono de transacciones con colas de AWS SQS.</li>
+          <li>Optimicé la plataforma interna de liquidación y recaudo construida en Nest.js (TypeScript), crítica para la operación de la empresa.</li>
+          <li>Automaticé tareas internas y de soporte técnico con herramientas de escritorio en Python (Tkinter).</li>
+          <li>Diagnostiqué y corregí incidencias en producción con MySQL y MongoDB, incluida una falla causada por la configuración del pipeline de CI/CD (Git y Azure DevOps).</li>
         </ul>
       </article>
       <article class="job reveal">
@@ -267,10 +267,18 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
     <div class="reveal">
       <div class="eyebrow">// proyectos</div>
       <h2>Lo que he construido.</h2>
-      <p class="lead">Repositorios públicos de práctica y aprendizaje. Los datos de lenguaje y estrellas se leen en vivo desde GitHub.</p>
+      <p class="lead">Proyectos propios, con su roadmap, decisiones técnicas y CI a la vista. Cada uno documenta qué hice, qué decidí y por qué.</p>
     </div>
     <div class="filters reveal" id="filters"></div>
-    <div class="projects" id="projects"></div>
+    <div class="projects" id="projects">
+      <!-- Respaldo sin JavaScript (vistas previas, buscadores). El script lo reemplaza con la misma información. -->
+      <article class="proj" data-c="Backend" data-repo="inventory-backend"><div class="proj-top"><span>Backend</span><span>↗</span></div><h3><a href="https://github.com/SrNe0/inventory-backend" target="_blank" rel="noopener">inventory-backend</a></h3><p>API de inventario en Java 25 y Spring Boot 4.1. Migraciones con Flyway, errores RFC 9457, paginación con lista blanca de orden y 59 pruebas, incluida una de concurrencia con 8 hilos contra PostgreSQL real (Testcontainers). Release v0.2.0.</p><div class="chips"><span class="chip">Java 25</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">Testcontainers</span></div><div class="meta"><span class="lang"></span><span class="stars"></span></div></article>
+      <article class="proj" data-c="Backend" data-repo="reservas-app"><div class="proj-top"><span>Backend</span><span>↗</span></div><h3><a href="https://github.com/SrNe0/reservas-app" target="_blank" rel="noopener">reservas-app</a></h3><p>Reservas y turnos para negocios pequeños, multi-negocio. Llaves foráneas compuestas para que una reserva no mezcle servicios o recursos de negocios distintos, login con JWT y, como siguiente reto, cero dobles reservas cuando dos personas piden el mismo turno. En desarrollo.</p><div class="chips"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">JWT</span></div><div class="meta"><span class="lang"></span><span class="stars"></span></div></article>
+      <article class="proj" data-c="Full Stack" data-repo="finanzas-app"><div class="proj-top"><span>Full Stack</span><span>↗</span></div><h3><a href="https://github.com/SrNe0/finanzas-app" target="_blank" rel="noopener">finanzas-app</a></h3><p>App de finanzas personales: deudas, gastos y fuentes de dinero en pesos colombianos. React, Fastify, Prisma y SQLite.</p><div class="chips"><span class="chip">React</span><span class="chip">Fastify</span><span class="chip">Prisma</span><span class="chip">SQLite</span></div><div class="links"><a class="demo" href="https://finanzas-demo.srne0.dev" target="_blank" rel="noopener">● Demo en vivo ↗</a></div><div class="meta"><span class="lang"></span><span class="stars"></span></div></article>
+      <article class="proj" data-c="Frontend" data-repo="AdminPanel"><div class="proj-top"><span>Frontend</span><span>↗</span></div><h3><a href="https://github.com/SrNe0/AdminPanel" target="_blank" rel="noopener">AdminPanel</a></h3><p>Panel administrativo con CRUD de clientes, proveedores y usuarios, rutas protegidas y CI.</p><div class="chips"><span class="chip">React 19</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span></div><div class="links"><a class="demo" href="https://admin.srne0.dev" target="_blank" rel="noopener">● Demo en vivo ↗</a></div><div class="meta"><span class="lang"></span><span class="stars"></span></div></article>
+      <article class="proj" data-c="Backend" data-repo="contact_manager"><div class="proj-top"><span>Backend</span><span>↗</span></div><h3><a href="https://github.com/SrNe0/contact_manager" target="_blank" rel="noopener">contact_manager</a></h3><p>Gestor de contactos por consola en Python puro: arquitectura por capas, almacenamiento JSON seguro, búsqueda flexible y exportación CSV.</p><div class="chips"><span class="chip">Python</span><span class="chip">CLI</span><span class="chip">JSON</span><span class="chip">CSV</span></div><div class="links"><a class="demo" href="/contact-manager/" target="_blank" rel="noopener">● Demo en vivo ↗</a></div><div class="meta"><span class="lang"></span><span class="stars"></span></div></article>
+      <article class="proj" data-c="Herramientas" data-repo="thinkpad-fan-control"><div class="proj-top"><span>Herramientas</span><span>↗</span></div><h3><a href="https://github.com/SrNe0/thinkpad-fan-control" target="_blank" rel="noopener">thinkpad-fan-control</a></h3><p>Monitor y controlador gráfico de la velocidad del ventilador para portátiles Lenovo ThinkPad en Linux.</p><div class="chips"><span class="chip">Linux</span><span class="chip">GUI</span><span class="chip">Hardware</span></div><div class="meta"><span class="lang"></span><span class="stars"></span></div></article>
+    </div>
   </section>
 
   <section id="certificaciones">
@@ -279,18 +287,19 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
       <h2>Formación complementaria.</h2>
     </div>
     <div class="certs reveal">
-      <div class="cert"><div class="yr">2026</div><h3>Ciberseguridad de Google</h3><p>Google Career Certificates · Coursera</p></div>
-      <div class="cert"><div class="yr">2025</div><h3>Ciberseguridad Básica</h3><p>MinTIC y Asociación Nacional para el Desarrollo Social (Andes)</p></div>
-      <div class="cert"><div class="yr">2023</div><h3>Backend</h3><p>Oracle Next Education (ONE)</p></div>
-      <div class="cert"><div class="yr">edX</div><h3>CS50x: Intro to Computer Science</h3><p>Harvard University</p></div>
+      <div class="cert"><div class="yr">Abr 2026</div><h3>Google Cybersecurity</h3><p>Google Career Certificates · Coursera · 8 cursos</p></div>
+      <div class="cert"><div class="yr">Mar 2026</div><h3>CS50x: Introduction to Computer Science</h3><p>Harvard University · edX</p></div>
+      <div class="cert"><div class="yr">Nov 2025</div><h3>LFS101: Introduction to Linux</h3><p>The Linux Foundation</p></div>
+      <div class="cert"><div class="yr">Ago 2025</div><h3>Bootcamp Ciberseguridad Básico</h3><p>MinTIC y ANDES · 159 h</p></div>
+      <div class="cert"><div class="yr">Jun 2023</div><h3>Back-end: Java y Spring Boot</h3><p>Oracle Next Education (ONE) · 343 h</p></div>
     </div>
   </section>
 
   <section id="contacto">
     <div class="contact reveal">
       <div class="eyebrow">// contacto</div>
-      <h2>¿Construimos algo juntos?</h2>
-      <p class="lead">Estoy buscando mi próximo reto como desarrollador backend. Escríbeme y conversamos.</p>
+      <h2>¿Necesitas a alguien en tu backend?</h2>
+      <p class="lead">Busco un rol como desarrollador backend junior con Java/Spring Boot o Python. Remoto, híbrido o presencial: puedo trasladarme de ciudad.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:diegosistemas29@hotmail.com">diegosistemas29@hotmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/diego-medina-srneo" target="_blank" rel="noopener">LinkedIn</a>
@@ -323,7 +332,7 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
   });
 
   /* rol que se escribe */
-  var roles=['APIs REST con FastAPI','Backends con Nest.js','Servicios con Spring Boot','Bases de datos y seguridad'];
+  var roles=['APIs REST con FastAPI','Colas con AWS SQS','Servicios con Spring Boot','Pruebas con Testcontainers'];
   var typed=document.getElementById('typed');
   if(reduce){ typed.textContent=roles[0]; }
   else{
@@ -346,10 +355,11 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
     '  <span class="k">"nombre"</span>: <span class="s">"Diego Medina"</span>,',
     '  <span class="k">"rol"</span>: <span class="s">"Backend Developer"</span>,',
     '  <span class="k">"ubicacion"</span>: <span class="s">"Bucaramanga, CO"</span>,',
-    '  <span class="k">"estudios"</span>: <span class="s">"Ing. de Sistemas · UIS"</span>,',
+    '  <span class="k">"estudios"</span>: <span class="s">"Ing. de Sistemas · UIS (pendiente de grado)"</span>,',
     '  <span class="k">"stack"</span>: [<span class="s">"Python"</span>, <span class="s">"TypeScript"</span>, <span class="s">"Java"</span>],',
     '  <span class="k">"frameworks"</span>: [<span class="s">"FastAPI"</span>, <span class="s">"Nest.js"</span>, <span class="s">"Spring Boot"</span>],',
     '  <span class="k">"db"</span>: [<span class="s">"PostgreSQL"</span>, <span class="s">"MySQL"</span>, <span class="s">"MongoDB"</span>],',
+    '  <span class="k">"construyendo"</span>: <span class="s">"inventory-backend v0.3 · productos"</span>,',
     '  <span class="k">"open_to_work"</span>: <span class="n">true</span>',
     '}',
     '<span class="c">HTTP 200</span> <span class="status">OK</span>'
@@ -394,10 +404,10 @@ footer{padding:36px 0 50px;text-align:center;color:var(--muted);font-size:13px}
 
   /* proyectos */
   var projects=[
-    {n:'inventory-backend',d:'API REST de control de inventario con Java, Spring Boot y PostgreSQL.',t:['Java','Spring Boot','PostgreSQL','REST'],c:'Backend'},
+    {n:'inventory-backend',d:'API de inventario en Java 25 y Spring Boot 4.1. Migraciones con Flyway, errores RFC 9457, paginación con lista blanca de orden y 59 pruebas, incluida una de concurrencia con 8 hilos contra PostgreSQL real (Testcontainers). Release v0.2.0.',t:['Java 25','Spring Boot','PostgreSQL','Testcontainers'],c:'Backend'},
+    {n:'reservas-app',d:'Reservas y turnos para negocios pequeños, multi-negocio. Llaves foráneas compuestas para que una reserva no mezcle servicios o recursos de negocios distintos, login con JWT y, como siguiente reto, cero dobles reservas cuando dos personas piden el mismo turno. En desarrollo.',t:['Java 21','Spring Boot','PostgreSQL','JWT'],c:'Backend'},
     {n:'finanzas-app',d:'App de finanzas personales: deudas, gastos y fuentes de dinero en pesos colombianos. React, Fastify, Prisma y SQLite.',t:['React','Fastify','Prisma','SQLite'],c:'Full Stack',demo:'https://finanzas-demo.srne0.dev'},
     {n:'AdminPanel',d:'Panel administrativo con CRUD de clientes, proveedores y usuarios, rutas protegidas y CI.',t:['React 19','Vite','Tailwind CSS'],c:'Frontend',demo:'https://admin.srne0.dev'},
-    {n:'reservas-app',d:'Plataforma de reservas y turnos para negocios.',t:['Reservas','Turnos'],c:'Full Stack'},
     {n:'contact_manager',d:'Gestor de contactos por consola en Python puro: arquitectura por capas, almacenamiento JSON seguro, búsqueda flexible y exportación CSV.',t:['Python','CLI','JSON','CSV'],c:'Backend',demo:'/contact-manager/'},
     {n:'thinkpad-fan-control',d:'Monitor y controlador gráfico de la velocidad del ventilador para portátiles Lenovo ThinkPad en Linux.',t:['Linux','GUI','Hardware'],c:'Herramientas'}
   ];
